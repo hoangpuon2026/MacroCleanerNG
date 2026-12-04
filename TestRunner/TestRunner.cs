@@ -143,7 +143,7 @@ static class TestRunner
         Check("Quét lại sạch", !Cleaner.Inspect(dirty).Infected);
 
         // ---- file hỏng / ZIP lạ ----
-        Console.WriteLine("— Kháng ch散 file rác —");
+        Console.WriteLine("— Kháng chiu file rác —");
         string junk = Path.Combine(dir, "junk.docm");
         File.WriteAllBytes(junk, new byte[] { 0x50, 0x4B, 0x03, 0x04, 0xFF, 0xFF, 0xFF }); // zip hỏng
         var v11 = Cleaner.Inspect(junk);
