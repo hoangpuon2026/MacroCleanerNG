@@ -1,7 +1,7 @@
 # 🛡️ Macro Cleaner NG
 
 **Diệt virus macro Word/Excel — miễn phí, mã nguồn mở (MIT), không quảng cáo, không chạy ngầm.**
-*Design by TrumSo - 0377393907*
+*Design by TrumSo*
 
 Công cụ dành cho giáo viên và người dùng văn phòng: phát hiện và dọn sạch virus macro
 (Kangatang...) trong file Office, có sao lưu mọi thao tác — không bao giờ xóa nhầm mất dữ liệu.
@@ -64,4 +64,4 @@ mở Issue cho báo lỗi, Pull Request cho bản sửa. Đọc `PRIVACY.txt` đ
 
 ---
 
-*Design by TrumSo - 0377393907 — biên soạn cùng AI, mã nguồn mở MIT*
+*Design by TrumSo — biên soạn cùng AI, mã nguồn mở MIT*

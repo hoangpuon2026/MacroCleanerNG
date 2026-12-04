@@ -29,4 +29,4 @@ trường hợp bất khả kháng, nhưng mọi thao tác dọn dẹp đều đ
 vùng cách ly (%AppData%\MacroCleanerNG\Quarantine) trước khi thực hiện và
 có thể khôi phục lại.
 
-Liên hệ: TrumSo — 0377393907
+Liên hệ: TrumSo — qua Zalo hoặc mở Issue trên GitHub (số điện thoại riêng, không công khai)

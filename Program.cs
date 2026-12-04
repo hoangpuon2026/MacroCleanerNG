@@ -106,7 +106,7 @@ namespace MacroCleanerNG
             };
             var subtitle = new Label
             {
-                Text = "Design by TrumSo - 0377393907",
+                Text = "Design by TrumSo",
                 Dock = DockStyle.Bottom,
                 Height = 30,
                 ForeColor = Color.FromArgb(148, 163, 184),
@@ -547,7 +547,7 @@ namespace MacroCleanerNG
                 sb.AppendLine("╚══════════════════════════════════════════════════╝");
                 sb.AppendLine("Thời điểm : " + DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss"));
                 sb.AppendLine("Máy       : " + Environment.MachineName + " | User: " + Environment.UserName);
-                sb.AppendLine("Design by : TrumSo - 0377393907");
+                sb.AppendLine("Design by : TrumSo");
                 sb.AppendLine("Nguồn luật: " + Cleaner.RulesSource);
                 sb.AppendLine();
                 sb.AppendLine("──────── TỔNG KẾT ────────");
@@ -824,7 +824,7 @@ namespace MacroCleanerNG
             var sb = new StringBuilder();
             sb.AppendLine("╔══════════════════════════════════════════════════════════╗");
             sb.AppendLine("║     ℹ️  MACRO CLEANER NG — THÔNG TIN MINH BẠCH             ║");
-            sb.AppendLine("║        Design by TrumSo - 0377393907                    ║");
+            sb.AppendLine("║        Design by TrumSo                    ║");
             sb.AppendLine("╚══════════════════════════════════════════════════════════╝");
             sb.AppendLine();
             sb.AppendLine("📌 PHIÊN BẢN");
@@ -864,8 +864,9 @@ namespace MacroCleanerNG
             sb.AppendLine("     Hash trùng = mã nguồn và file chạy khớp nhau 100%.");
             sb.AppendLine();
             sb.AppendLine("📞 LIÊN HỆ");
-            sb.AppendLine("   Tác giả: TrumSo — Điện thoại/Zalo: 0377393907");
-            sb.AppendLine("   Báo lỗi, đề xuất, xin mã nguồn: gọi trực tiếp hoặc Zalo.");
+            sb.AppendLine("   Tác giả: TrumSo — Zalo: xin số qua tin nhắn riêng (số không công khai)");
+            sb.AppendLine("   Hoặc mở Issue tại: github.com/hoangpuon2026/MacroCleanerNG");
+            sb.AppendLine("   Báo lỗi, đề xuất, xin mã nguồn: nhắn Zalo hoặc mở Issue.");
 
             var dlg = new Form
             {
@@ -922,7 +923,7 @@ namespace MacroCleanerNG
             var sb = new StringBuilder();
             sb.AppendLine("╔══════════════════════════════════════════════════════╗");
             sb.AppendLine("║        📖 HƯỚNG DẪN SỬ DỤNG MACRO CLEANER NG          ║");
-            sb.AppendLine("║   Design by TrumSo - 0377393907                      ║");
+            sb.AppendLine("║   Design by TrumSo                      ║");
             sb.AppendLine("╚══════════════════════════════════════════════════════╝");
             sb.AppendLine();
             sb.AppendLine("🦠 VIRUS MACRO LÀ GÌ?");

@@ -1,6 +1,6 @@
 ════════════════════════════════════════════════════════════
  MACRO CLEANER NG — CAM KẾT QUYỀN RIÊNG TƯ & MINH BẠCH
- Design by TrumSo - 0377393907
+ Design by TrumSo
 ════════════════════════════════════════════════════════════
 
 1. CHƯƠNG TRÌNH KHÔNG GỬI DỮ LIỆU RA MẠNG
@@ -48,5 +48,5 @@ nút "ℹ️ Giới thiệu & Minh bạch" tự hash chính file đang chạy):
    → xem trang Giới thiệu trong chương trình tại thời điểm chạy.
 
 ════════════════════════════════════════════════════════════
- TrumSo — 0377393907
+ TrumSo — Zalo: xin số qua tin nhắn riêng hoặc mở Issue trên repo
 ════════════════════════════════════════════════════════════
