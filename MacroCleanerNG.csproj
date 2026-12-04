@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\icon.ico</ApplicationIcon>
+    <AssemblyName>MacroCleanerNG</AssemblyName>
+    <Version>3.0.0</Version>
+    <AssemblyTitle>Macro Cleaner NG</AssemblyTitle>
+    <Product>Macro Cleaner NG — Design by TrumSo</Product>
+    <Company>TrumSo</Company>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="TestRunner\**" />
+    <None Remove="TestRunner\**" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+  </ItemGroup>
+</Project>

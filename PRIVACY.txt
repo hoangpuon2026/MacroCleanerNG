@@ -1,0 +1,52 @@
+════════════════════════════════════════════════════════════
+ MACRO CLEANER NG — CAM KẾT QUYỀN RIÊNG TƯ & MINH BẠCH
+ Design by TrumSo - 0377393907
+════════════════════════════════════════════════════════════
+
+1. CHƯƠNG TRÌNH KHÔNG GỬI DỮ LIỆU RA MẠNG
+   • Toàn bộ mã nguồn (Cleaner.cs, Program.cs) KHÔNG chứa lời gọi
+     mạng nào: không HttpClient, không WebClient, không Socket,
+     không DNS, không tải cập nhật, không thống kê sử dụng,
+     không quảng cáo, không telemetry.
+   • Windows Firewall sẽ không ghi nhận tiến trình này kết nối
+     ra Internet — người dùng có thể tự kiểm chứng.
+   • Dữ liệu chương trình tạo ra (vùng cách ly, log, luật, whitelist)
+     CHỈ nằm trong máy tại: %AppData%\MacroCleanerNG
+
+2. SAU NÀY NẾU CÓ CHỨC NĂNG DÙNG MẠNG (ví dụ cập nhật luật)
+   Khi đó bắt buộc phải:
+   • Ghi rõ TẠI TRANG "ℹ️ Giới thiệu" trong chương trình:
+     địa chỉ server, dữ liệu gửi đi, tần suất.
+   • Ghi trong file changes.txt của bản phát hành.
+   • MẶC ĐỊNH TẮT, chỉ bật khi người dùng chủ động đồng ý.
+   Cho đến khi có thông báo trên trang Giới thiệu, mọi bản
+   phát hành đều KHÔNG có kết nối mạng.
+
+3. QUYỀN HẠN CỦA CHƯƠNG TRÌNH (xin phép rõ ràng)
+   Chương trình yêu cầu quyền Admin (requireAdministrator) vì nó có thể:
+   • Đọc / sửa / xóa file Office trong các thư mục BẠN chọn quét
+   • Kết thúc tiến trình Office (WINWORD, EXCEL, POWERPNT)
+     khi bạn bấm nút "🎯 Diệt gốc"
+   • Ghi Registry:
+       - Khóa Trust Center của Office (khi bấm "🛡️ Hardening")
+       - Khóa HKCU\...\Run (khi bật "🚀 Khởi động cùng Win")
+       - Khóa Policy để chặn macro tải từ Internet
+   Mọi thao tác phá hủy đều có backup trong vùng cách ly
+   trước khi thực hiện, kèm SHA-256, khôi phục được.
+
+4. MÃ NGUỒN VÀ KIỂM ĐỊNH
+   • Mã nguồn đầy đủ (Cleaner.cs, Program.cs) kèm bản phát hành.
+   • Giấy phép MIT — xem LICENSE.txt.
+   • Bộ kiểm thử tự động: dotnet run --project TestRunner (15 bài).
+   • Khuyến nghị kiểm định bên thứ ba: nhờ một lập trình viên khác
+     đọc code, hoặc tự biên dịch lại (dotnet publish) rồi so SHA-256
+     với bản phát hành — hash trùng nghĩa là mã nguồn và file chạy
+     khớp nhau 100%, không có mã ẩn nào khác.
+
+SHA-256 của MacroCleanerNG.exe (xem trong chương trình:
+nút "ℹ️ Giới thiệu & Minh bạch" tự hash chính file đang chạy):
+   → xem trang Giới thiệu trong chương trình tại thời điểm chạy.
+
+════════════════════════════════════════════════════════════
+ TrumSo — 0377393907
+════════════════════════════════════════════════════════════

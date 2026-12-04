@@ -1,0 +1,71 @@
+════════════════════════════════════════════════════════════
+[CHIA SẺ] Macro Cleaner NG — diệt virus macro Word/Excel
+Mã nguồn mở (MIT) — MỜI RÀ SOÁT MÃ
+════════════════════════════════════════════════════════════
+
+Xin chào mọi người!
+
+Tôi là giáo viên Tin học, đã từng dính virus macro Kangatang lây
+trên máy chiếu của trường. Trên GitHub thấy vài tool diệt macro
+nhưng đóng nguồn, đòi kích hoạt, nên tôi cho viết lại từ đầu một tool
+MIỄN PHÍ, MÃ NGUỒN CÔNG KHAI.
+
+────────────────────────────────────────
+📎 TẢI VỀ
+────────────────────────────────────────
+• Bản cài đặt: MacroCleanerNG_Setup.exe (70 MB)
+• Bản xách tay: MacroCleanerNG.exe (76 MB, chạy không cần cài)
+• Mã nguồn: Cleaner.cs, Program.cs kèm trong bản cài đặt
+• Giấy phép: MIT — xem LICENSE.txt
+
+────────────────────────────────────────
+🔒 VÌ SAO AN TOÀN (MỜI RÀ SOÁT)
+────────────────────────────────────────
+Tool này có quyền hạn cao (sửa/xóa file, kill tiến trình Office,
+ghi Registry) nên tôi RẤT MỜI anh em rà soát mã nguồn:
+
+1. Đọc 2 file .cs — toàn bộ logic chỉ có ~2000 dòng, dễ đọc
+2. Chạy bộ test tự động: dotnet run --project TestRunner (15 bài)
+3. Tự biên dịch lại: dotnet publish — rồi so SHA-256 với bản tải
+   Hash trùng = mã nguồn và file chạy khớp 100%, không mã ẩn
+
+Phát hiện lỗi/bảo mật: reply trực tiếp hoặc nhắn riêng cho tôi
+(SDT/Zalo dưới cuối bài). Nhờ trước với mọi góp ý!
+
+────────────────────────────────────────
+⚡ CAM KẾT KHÔNG MẠNG
+────────────────────────────────────────
+Không HttpClient, không Socket, không cập nhật tự động, không
+telemetry — Firewall sẽ không thấy tiến trình kết nối ra ngoài.
+Chi tiết trong PRIVACY.txt. Sau này nếu thêm chức năng mạng
+(ví dụ cập nhật luật), sẽ ghi rõ ngay trong trang Giới thiệu.
+
+────────────────────────────────────────
+✨ TÍNH NĂNG CHÍNH
+────────────────────────────────────────
+• 🔍 Quét Office (.docm .xlsm .pptm... + .doc/.xls/.rtf cũ)
+  bằng hệ chấm điểm — không đoán mò theo từ khóa
+• 🧹 Dọn macro có backup vào vùng cách ly (SHA-256, khôi phục được)
+• 🛡️ Hardening: chặn macro từ Internet + audit Trust Center
+• 🪖 Lính gác theo dõi Downloads/Documents/Zalo thời gian thực
+• 📦 Cách ly + khôi phục từng file, hạn 30 ngày tự dọn
+• 📥 Luật dò load từ file ngoài, ký RSA — cộng đồng tự thêm
+• 💾 Xuất báo cáo TXT/CSV/JSON
+• ⚙️ .NET 8 self-contained — Win 10/11 x64 chạy ngay, không cần cài
+
+────────────────────────────────────────
+SHA-256 bản hiện tại
+────────────────────────────────────────
+MacroCleanerNG.exe:
+0e6a71b21191c4d89022ce1ab98a99a9d7561e47392642caf0c9fdd9a778f43f
+(Kiểm tra: Get-FileHash .\MacroCleanerNG.exe -Algorithm SHA256)
+
+────────────────────────────────────────
+📞 LIÊN HỆ
+────────────────────────────────────────
+TrumSo — 0377393907 (gọi trực tiếp hoặc Zalo)
+Design by TrumSo - 0377393907
+
+Cảm ơn anh em đã đọc. Ai rà xong mà thấy sạch thì giúp tôi một
+câu xác nhận trong reply — giáo viên nào cũng sẽ yên tâm hơn!
+════════════════════════════════════════════════════════════

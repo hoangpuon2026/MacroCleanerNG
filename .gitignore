@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+installer/
+*.pdb
+rules_private_key.xml
+rules_signed.txt
